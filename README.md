@@ -1,5 +1,7 @@
 # Federated ICU Mortality on eICU-CRD 🏥🔗
 
+![repo health](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/TasnimPuc/bd-rooftop-solar-calculator/main/.github/health/badge.json)
+
 Does federated learning help hospitals predict ICU mortality without pooling their data? This repo treats every hospital
 in **eICU-CRD** as a separate client. It trains the same MLP five ways on the **full dataset** and compares them inside
 each hospital and on hospitals the models never saw.
